@@ -52,6 +52,12 @@ input[type=text]{font:inherit;font-size:1.3rem;width:100%;max-width:360px;paddin
 .card.sel{border-color:var(--accent)}
 .card.done,.card.done:disabled{border-color:var(--ok);background:var(--okbg);color:var(--ok);opacity:1}
 .card.bad{border-color:var(--bad);background:var(--badbg)}
+.home{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:11px 20px;min-height:46px;border-radius:999px;background:#1f6feb;color:#fff;text-decoration:none;font-weight:800;font-size:1rem;letter-spacing:.01em;box-shadow:0 4px 12px rgba(31,111,235,.35);transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.home:hover{background:#1a5fd0;transform:translateY(-2px);box-shadow:0 6px 16px rgba(31,111,235,.45)}
+.home:active{transform:translateY(0)}
+.home:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .home{background:#5aa2ff;color:#06182e;box-shadow:0 4px 12px rgba(90,162,255,.3)}:root:not([data-theme="light"]) .home:hover{background:#7bb6ff}}
+@media (prefers-reduced-motion:reduce){.home{transition:none}.home:hover{transform:none}}
 </style>
 </head>
 <body>
